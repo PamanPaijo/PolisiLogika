@@ -6,13 +6,16 @@ Game berbahasa Indonesia untuk belajar mengenali sesat pikir (logical fallacy). 
 
 ## Isi
 
+Sebelum bertugas, pemain membaca Buku Catatan Kepolisian: materi singkat 12 sesat pikir yang umum.
+
+
 | Tingkat | Kasus | Interogasi | Pilihan pasal |
 |---|---|---|---|
 | 1. Taruna | 10 | 8 | 3 |
 | 2. Inspektur | 10 | 6 | 5 |
 | 3. Komisaris | 10 | 4 | 12, tanpa Buku Pasal |
 
-Lulus dengan minimal 7 keputusan tepat untuk membuka tingkat berikutnya. Tidak semua tersangka bersalah.
+Lulus dengan minimal 7 keputusan tepat untuk membuka tingkat berikutnya. Tidak semua tersangka bersalah. Dari 30 kasus, 12 jenis fallacy muncul masing-masing dua kali, dan 6 argumen lainnya sah.
 
 ## Menjalankan
 
@@ -32,4 +35,4 @@ Semua kasus ada di daftar `CASES` dalam `index.html`. Pembagian tingkat diatur d
 
 ## Catatan untuk fasilitator
 
-Beberapa kasus tingkat 3 bernuansa gereja. Yang dinilai adalah cara berargumennya, bukan Alkitab atau iman. Dampingi dengan diskusi.
+Beberapa kasus bernuansa gereja. Yang dinilai adalah cara berargumennya, bukan Alkitab atau iman. Dampingi dengan diskusi.
